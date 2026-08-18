@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Adil Mishelov – Creative Media Portfolio</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #0e0e0e;
+            color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* upper banner */
+        .hero-section {
+            background: url('construct_files/RobloxThumbnail.png') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: end;
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .hero-section h1 {
+            font-size: 48px;
+            margin: 0;
+            color: #ffffff;
+            text-shadow: 0 0 15px rgba(0,0,0,0.6);
+        }
+
+        .hero-section p {
+            font-size: 20px;
+            margin-top: 10px;
+            color: #d0d0d0;
+        }
+
+        /* i wasnt sure if i should "class" everything, but i thought it would be cleaner if I'll do so */
+        .portfolio-section {
+            padding: 60px 10%;
+            background-color: #111;
+            text-align: center;
+        }
+
+        .portfolio-section h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .portfolio-section p {
+            font-size: 18px;
+            color: #aaa;
+            margin-bottom: 40px;
+        }
+
+        .work-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .work-item {
+            background-color: #1a1a1a;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+            transition: transform 0.3s;
+        }
+
+        .work-item:hover {
+            transform: scale(1.03);
+        }
+
+        .work-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .work-item h3 {
+            margin: 15px 0 5px;
+        }
+
+        /* О себе */
+        .about-section {
+            padding: 60px 10%;
+            background-color: #0e0e0e;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .about-photo {
+            flex: 1 1 250px;
+            max-width: 300px;
+        }
+
+        .about-photo img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+
+        .about-text {
+            flex: 2 1 400px;
+        }
+
+        .about-text h2 {
+            margin-top: 0;
+        }
+
+        .about-text p {
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #111;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+    <section class="hero-section">
+        <h1>Adil Mishelov</h1>
+        <p>Creative Media & Game Design</p>
+    </section>
+
+    <section class="portfolio-section">
+        <h2>Portfolio</h2>
+        <p>Design, simulate & composite for animation, games, and visual storytelling.</p>
+
+        <div class="work-grid">
+
+            <!-- Project 1: Holofair -->
+            <div class="work-item">
+                <img src="construct_files/holofair_MOTF.png" alt="Holofair Project">
+                <h3>Holofair</h3>
+            </div>
+
+            <!-- Project 2: Bridge Defender -->
+            <div class="work-item">
+                <img src="construct_files/roblox_gif.gif" alt="Bridge Defender Project">
+                <h3>Bridge Defender</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-photo">
+            <img src="construct_files/Adil.png" alt="Adil portrait">
+        </div>
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                I’m passionate about creating visually engaging stories through animation and design.
+                My goal is to combine creativity with technical precision to produce work that connects
+                with audiences and enhances the visual experience. I value consistency, attention to detail,
+                and storytelling that feels alive.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p></p>
+    </footer>
+</body>
+</html>

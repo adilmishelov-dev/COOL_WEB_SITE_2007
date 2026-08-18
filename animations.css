@@ -1,0 +1,47 @@
+/* ==========================================================
+   animations.css
+   Отдельный файл со всеми @keyframes анимациями сайта.
+   Подключается вторым <link> в HTML, после основного CSS.
+   ========================================================== */
+
+/* Анимация 1: плавное появление секций снизу вверх при загрузке страницы */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-section,
+.portfolio-section-scroll,
+.about-section {
+    animation: fadeInUp 0.8s ease-out both;
+}
+
+/* небольшая задержка для каждой секции, чтобы они появлялись по очереди */
+.portfolio-section-scroll {
+    animation-delay: 0.7s;
+}
+
+.about-section {
+    animation-delay: 0.3s;
+}
+
+
+/* Анимация 2: лёгкая пульсация свечения у заголовка в hero-секции */
+@keyframes glowPulse {
+    0%, 100% {
+        text-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+    }
+    50% {
+        text-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+    }
+}
+
+.hero-section h1 {
+    animation: glowPulse 3s ease-in-out infinite;
+}
